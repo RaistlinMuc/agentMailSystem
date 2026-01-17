@@ -1,0 +1,10 @@
+# Copy to either:
+#   - ./agentMailSystem/config.yaml
+#   - ~/.agentMailSystem/config.yaml
+#
+# Note: ./agentMailSystem/ is runtime state and is ignored by git.
+
+nats:
+  url: nats://127.0.0.1:4222
+  # creds: /absolute/path/to/user.creds
+

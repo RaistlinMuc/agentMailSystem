@@ -1,0 +1,14 @@
+/build/
+*.db
+.agentMailSystem/
+.DS_Store
+*.creds
+*.nkey
+*.jwt
+agentmessaging.*.yaml
+agentmessaging.*.yml
+.env
+agentMailSystem/
+testAgents/**/inbox.log
+testAgents/**/inbox.err
+testAgents/**/inbox.pid
